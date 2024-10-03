@@ -1,1 +1,1 @@
-Welcome to the Clayium wiki! (WIP)
+https://bqc0n.github.io/clayium-wiki/
