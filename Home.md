@@ -1,1 +1,1 @@
-https://clayium.bqc0n.com
+wiki page: https://trcdevelopers.github.io/Clayium/
